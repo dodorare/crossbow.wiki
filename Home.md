@@ -31,8 +31,7 @@ Or transfer APK file `./target/debug/apk/Creator.apk` to your phone with any mes
 Pre-requirements:
 
 * Cloned `creator-rs` repository
-* Android SDK
-* Android NDK
+* Android [SDK](https://developer.android.com/games/sdk) and [NDK](https://developer.android.com/ndk/guides)
 * Installed [platform-tools](https://developer.android.com/studio/releases/platform-tools.html)
 
 Install `cargo-creator` tool:
@@ -41,7 +40,7 @@ Install `cargo-creator` tool:
 cargo install cargo-creator
 ```
 
-Run this command in the `examples/app` folder of this project:
+Make sure that all Android-related environment variables are set in `PATH`. Run this command in the `examples/app` folder of this project:
 
 ```sh
 cargo creator build
