@@ -1,6 +1,6 @@
 # Creator Wiki
 
-This file will cover some of the basics of Android and iOS development with `creator-rs`.
+This file will cover some of the basics of Android and iOS development with `creator`.
 
 ## Android development
 
@@ -8,23 +8,23 @@ This file will cover some of the basics of Android and iOS development with `cre
 
 Pre-requirements:
 
-* Cloned `creator-rs` repository
-* Docker
+* Cloned `creator` repository
+* Installed [Docker](https://docs.docker.com/get-docker/)
 * Installed [adb](https://developer.android.com/studio/command-line/adb) (optional)
 
 To run an example Android application with `docker` you will need to run the following command at the root of this project:
 
 ```sh
-docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/app docker.pkg.github.com/creator-rs/creator/android cargo creator build
+docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint docker.pkg.github.com/creator-rs/creator/android cargo creator build --release
 ```
 
 Install APK on connected Android phone via USB:
 
 ```sh
-adb install ./target/debug/apk/Creator.apk
+adb install ./target/release/apk/Creator Paint.apk
 ```
 
-Or transfer APK file `./target/debug/apk/Creator.apk` to your phone with any messenger or any file-hosting application.
+Or transfer APK file `./target/release/apk/Creator Paint.apk` to your phone with any messenger or any file-hosting application.
 
 ## Build with installed Android NDK
 
@@ -40,10 +40,10 @@ Install `cargo-creator` tool:
 cargo install cargo-creator
 ```
 
-Make sure that all Android-related environment variables are set in `PATH`. Run this command in the `examples/app` folder of this project:
+Make sure that all Android-related environment variables are set in `PATH`. Run this command in the `examples/paint` folder of this project:
 
 ```sh
-cargo creator build
+cargo creator build --release
 ```
 
 ## Run it on an Android smartphone
