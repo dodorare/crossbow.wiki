@@ -12,7 +12,15 @@ Pre-requirements:
 * Installed [Docker](https://docs.docker.com/get-docker/)
 * Installed [adb](https://developer.android.com/studio/command-line/adb) (optional)
 
-To run an example Android application with `docker` you will need to run the following command at the root of this project:
+To run an example Android application with `docker` you will need to following steps:
+
+Login to docker Github packages by creating a personal token [here](https://github.com/settings/tokens/new) with `read:packages` scope. Then login with the following command (where `GITHUB_USERNAME` is your Github user name and `GITHUB_TOKEN` is you created token):
+
+```sh
+docker login -u $GITHUB_USERNAME -p $GITHUB_TOKEN docker.pkg.github.com
+```
+
+Run the following command at the root of this project:
 
 ```sh
 docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint docker.pkg.github.com/creator-rs/creator/android cargo creator build --release
