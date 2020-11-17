@@ -23,7 +23,7 @@ docker login -u $GITHUB_USERNAME -p $GITHUB_TOKEN docker.pkg.github.com
 Run the following command at the root of this project:
 
 ```sh
-docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint docker.pkg.github.com/creator-rs/creator/android cargo creator build --release
+docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint docker.pkg.github.com/creator-rs/creator/android creator build --release
 ```
 
 Install APK on connected Android phone via USB:
