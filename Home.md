@@ -14,16 +14,16 @@ Pre-requirements:
 
 To run an example Android application with `docker` you will need to following steps:
 
-Login to docker Github packages by creating a personal token [here](https://github.com/settings/tokens/new) with `read:packages` scope. Then login with the following command (where `GITHUB_USERNAME` is your Github user name and `GITHUB_TOKEN` is you created token):
+Download the Docker image:
 
 ```sh
-docker login -u $GITHUB_USERNAME -p $GITHUB_TOKEN docker.pkg.github.com
+docker pull ghcr.io/creator-rs/android:latest
 ```
 
 Run the following command at the root of this project:
 
 ```sh
-docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint docker.pkg.github.com/creator-rs/creator/android creator build --release
+docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint ghcr.io/creator-rs/android creator build --release
 ```
 
 Install APK on connected Android phone via USB:
