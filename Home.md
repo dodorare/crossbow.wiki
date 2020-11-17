@@ -48,7 +48,7 @@ Install `cargo-creator` tool:
 cargo install cargo-creator
 ```
 
-Make sure that all Android-related environment variables are set in `PATH`. Run this command in the `examples/paint` folder of this project:
+Make sure that all Android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`. Run this command in the `examples/paint` folder of this project:
 
 ```sh
 cargo creator build --release
