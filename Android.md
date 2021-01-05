@@ -2,8 +2,9 @@
 
 Pre-requirements:
 
-* Cloned `creator-rs` repository
-* Android [SDK](https://developer.android.com/games/sdk) and [NDK](https://developer.android.com/ndk/guides)
+* Installed `creator` command-line tool
+* Cloned `creator-rs` repository (for `paint` project example)
+* Installed Android [SDK](https://developer.android.com/games/sdk) and [NDK](https://developer.android.com/ndk/guides)
 * Installed [platform-tools](https://developer.android.com/studio/releases/platform-tools.html)
 
 Make sure that all Android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`.
@@ -17,10 +18,10 @@ rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-andro
 Run this command in the `examples/paint` folder of this project:
 
 ```sh
-cargo creator build --release
+creator build android --release
 ```
 
-The above command will generate an APK file in `<PROJECT_ROOT>/target/release/apk/<EXAMPLE_NAME>.apk` that you can install on your smartphone.
+The above command will generate an APK file in `<PROJECT_ROOT>/target/android/release/<EXAMPLE_NAME>.apk` that you can install on your smartphone.
 
 ## Run it on an Android smartphone
 
@@ -33,10 +34,10 @@ cd ../../
 Install APK on connected Android phone via USB:
 
 ```sh
-adb install ./target/release/apk/Creator Paint.apk
+adb install ./target/android/release/Creator Paint.apk
 ```
 
-Or transfer APK file `./target/release/apk/Creator Paint.apk` to your phone with any messenger or any file-hosting application.
+Or transfer APK file `./target/android/release/Creator Paint.apk` to your phone with any messenger or any file-hosting application.
 
 ## Watch Android logs
 
