@@ -2,12 +2,12 @@
 
 ## The `creator` command-line tool
 
-The `creator` command-line tool is how developers interact with everything that the Creator project provides.
+The `creator` command-line tool's goal is to simplify rust-developers lives by encapsulating boring stuff of Android and iOS build processes.
 
 ### Installation:
 
 ```sh
-cargo install --git=https://github.com/creator-rs/creator
+cargo install --git=https://github.com/creator-rs/creator cargo-creator
 ```
 
 Please note that for the correct work of the tool, you need to set up a development environment (ex. install some libraries such as `Android SDK`, `Android NDK`, etc).
