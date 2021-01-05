@@ -21,3 +21,9 @@ creator build android
 # or
 creator build apple
 ```
+
+### To view all commands that `creator` supports:
+
+```sh
+creator --help
+```
