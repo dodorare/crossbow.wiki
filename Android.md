@@ -1,3 +1,11 @@
+## Build with installed Android NDK
+
+Pre-requirements:
+
+* Cloned `creator-rs` repository
+* Android [SDK](https://developer.android.com/games/sdk) and [NDK](https://developer.android.com/ndk/guides)
+* Installed [platform-tools](https://developer.android.com/studio/releases/platform-tools.html)
+
 Make sure that all Android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`.
 
 Install necessary rustup targets by running the following command:
