@@ -4,7 +4,7 @@
 
 The `creator` command-line tool is how developers interact with everything that the Creator project provides.
 
-### Installation
+### Installation:
 
 ```sh
 cargo install --git=https://github.com/creator-rs/creator
