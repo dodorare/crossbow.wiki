@@ -2,8 +2,6 @@
 
 This file will cover some of the basics of Android and iOS development with `creator`.
 
-## Android development
-
 ## Build with Docker
 
 Pre-requirements:
