@@ -75,9 +75,6 @@ bevy = { git = "https://github.com/bevyengine/bevy", rev = "61b181a699ed2b450beb
 [patch.crates-io]
 cpal = { git = "https://github.com/MichaelHills/cpal", branch = "mike-ios" }
 
-[package.metadata.android]
-[package.metadata.android.manifest]
-
 [package.metadata.apple]
 build_targets = ["aarch64-apple-ios", "x86_64-apple-ios"]
 
