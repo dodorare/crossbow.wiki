@@ -72,6 +72,9 @@ edition = "2018"
 creator = "0.3"
 bevy = { git = "https://github.com/bevyengine/bevy", rev = "61b181a699ed2b450bebc8c14d96c6af55fa41cf" }
 
+[patch.crates-io]
+cpal = { git = "https://github.com/MichaelHills/cpal", branch = "mike-ios" }
+
 [package.metadata.android]
 [package.metadata.android.manifest]
 
@@ -109,4 +112,9 @@ fn main() {
 Now run build command:
 ```sh
 creator build apple --target=x86_64-apple-ios
+```
+
+And if you want to run on the simulator:
+```sh
+creator run apple --target=x86_64-apple-ios
 ```
