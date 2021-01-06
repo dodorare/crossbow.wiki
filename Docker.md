@@ -17,7 +17,7 @@ docker pull ghcr.io/creator-rs/android:latest
 Run the following command at the root of this project:
 
 ```sh
-docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint ghcr.io/creator-rs/android creator build --release
+docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint ghcr.io/creator-rs/android creator build android --release
 ```
 
 Install APK on connected Android phone via USB:
