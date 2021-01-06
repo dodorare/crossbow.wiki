@@ -96,7 +96,7 @@ supported_interface_orientations = ["portrait"]
 ```
 
 After this write the following code to `main.rs`:
-```rs
+```rust
 use bevy::prelude::*;
 
 #[creator::creator_main]
