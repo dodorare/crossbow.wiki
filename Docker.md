@@ -1,4 +1,4 @@
-## Build with Docker
+## Build Android with Docker
 
 Pre-requirements:
 
@@ -23,7 +23,7 @@ docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint ghcr.io/creator-rs/
 Install APK on connected Android phone via USB:
 
 ```sh
-adb install ./target/release/apk/Creator Paint.apk
+adb install ./target/android/release/Creator Paint.apk
 ```
 
-Or transfer APK file `./target/release/apk/Creator Paint.apk` to your phone with any messenger or any file-hosting application.
+Or transfer APK file `./target/android/release/Creator Paint.apk` to your phone with any messenger or any file-hosting application.
