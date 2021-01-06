@@ -33,9 +33,15 @@ Install `Xcode` from [App Store](https://apps.apple.com/us/app/xcode/id497799835
 Install the necessary `Xcode tools` using `Xcode`:
 1. Start `Xcode`.
 2. Choose `Preferences` from the `Xcode` menu.
-3. In the `General panel`, click `Downloads`.
-4. On the `Downloads` window, choose the `Components` tab.
-5. Click the Install button next to `Command Line Tools` (you are asked for your Apple Developer login during the install process).
+3. In the `Locations` panel, find the `Command Line Tools` field.
+4. Click on the `Command Line Tools` and select `Xcode` version (you are asked for your Apple Developer login during the install process).
+
+Login with Free Apple Developer/Apple Developer Program account:
+1. Start `Xcode`.
+2. Choose `Preferences` from the `Xcode` menu.
+3. In the `Accounts` panel, click the `+` sign (you are asked for your Apple Developer login during the install process).
+4. Click on Apple ID added account and find your name with `(Personal team)` postfix.
+5. Click `Download Manual Profiles`.
 
 Install `cargo-creator`:
 ```sh
