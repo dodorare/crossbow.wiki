@@ -43,6 +43,8 @@ Login with Free Apple Developer/Apple Developer Program account:
 4. Click on Apple ID added account and find your name with `(Personal team)` postfix.
 5. Click `Download Manual Profiles`.
 
+<img alt="Xcode Sign in" src="https://i.imgur.com/soD5gab.png" width="400px"></img>
+
 Install `cargo-creator`:
 ```sh
 cargo install --git=https://github.com/creator-rs/creator cargo-creator
