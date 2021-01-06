@@ -115,3 +115,35 @@ And if you want to run on the simulator:
 ```sh
 creator run apple --target=x86_64-apple-ios
 ```
+
+# Run your app on a real device
+
+To run your application on a real device you will need to open `Xcode` and create a new project
+with the same `bundle_identifier` as your app. Then you will find a `mobileprovision` file
+in the `~/Library/MobileDevice/Provisioning\ Profiles` folder (e.x: aec73e2f-c2f9-4e3b-9393-be19cc52fea3.mobileprovision).
+
+With command `security find-identity -p codesigning -v` - you will get a similar result:
+```sh
+$ security find-identity -p codesigning -v
+  1) AF96DABFC5DEE81E339ED8755DA8D1E48A87CBFE "Apple Development: <your-email>@gmail.com (TRGW43YM8W)"
+     1 valid identities found
+```
+
+The `AF96DABFC5DEE81E339ED8755DA8D1E48A87CBFE` value is our sign Identity. Save it for later use.
+
+Copy your code (in our case `TRGW43YM8W`) and place it in another command to get Team ID:
+```sh
+$ security find-certificate -c SRGWJ3YM8W -p | openssl x509 -subject
+subject= /UID=A9C7ZD8H7F/CN=Apple Development: <your-email>@gmail.com (TRGW43YM8W)/OU=AS9UV719T7/O=<your name>/C=US
+-----BEGIN CERTIFICATE-----
+MIIFtTCCBJ2...<rest-of-private-key>
+```
+
+Next to `OU` - you will find Team ID. (in our case `AS9UV719T7`).
+
+Now we are good to install our app on a real device. To run/build app for a real device you will need similar to this command to be run in your cargo project:
+```sh
+creator run apple --release --device --profile-name=aec73e2f-c2f9-4e3b-9393-be19cc52fea3.mobileprovision --team-identifier=AS9UV719T7 --identity=AF96DABFC5DEE81E339ED8755DA8D1E48A87CBFE
+```
+
+Now replace test data (`aec73e2f-c2f9-4e3b-9393-be19cc52fea3.mobileprovision`, `AS9UV719T7`, `AF96DABFC5DEE81E339ED8755DA8D1E48A87CBFE`) - with your own.
