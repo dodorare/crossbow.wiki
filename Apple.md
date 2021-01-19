@@ -73,7 +73,7 @@ creator = "0.3"
 bevy = { git = "https://github.com/bevyengine/bevy", rev = "61b181a699ed2b450bebc8c14d96c6af55fa41cf" }
 
 [patch.crates-io]
-cpal = { git = "https://github.com/MichaelHills/cpal", branch = "mike-ios" }
+cpal = { git = "https://github.com/creator-rs/cpal", branch = "mike-ios" }
 
 [package.metadata.apple]
 build_targets = ["aarch64-apple-ios", "x86_64-apple-ios"]
@@ -106,7 +106,7 @@ fn main() {
 }
 ```
 
-Now run build command:
+Now run the build command:
 ```sh
 creator build apple --target=x86_64-apple-ios
 ```
