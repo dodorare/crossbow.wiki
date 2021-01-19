@@ -41,7 +41,8 @@ Login with Free Apple Developer/Apple Developer Program account:
 2. Choose `Preferences` from the `Xcode` menu.
 3. In the `Accounts` panel, click the `+` sign (you are asked for your Apple Developer login during the install process).
 4. Click on Apple ID added account and find your name with `(Personal team)` postfix.
-5. Click `Download Manual Profiles`.
+5. Open `Manage Certificates` then click `+` and `Apple Development`.
+6. Close by clicking `Done` and click on `Download Manual Profiles`.
 
 <img alt="Xcode Sign in" src="https://i.imgur.com/soD5gab.png" width="400px"></img>
 
