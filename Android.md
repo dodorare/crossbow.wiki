@@ -7,7 +7,32 @@ Pre-requirements:
 * Installed Android [SDK](https://developer.android.com/games/sdk) and [NDK](https://developer.android.com/ndk/guides)
 * Installed [platform-tools](https://developer.android.com/studio/releases/platform-tools.html)
 
-Make sure that all Android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`.
+For the project to work properly we need to make sure that android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`.
+
+For that edit __~/.bash_profile__ or __~/.bashrc__ files so they contain those lines:
+
+```
+source "$HOME/.cargo/env"
+export ANDROID_HOME=$HOME/Android/Sdk
+export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+export ANDROID_NDK_ROOT=$HOME/Android/Sdk/ndk/22.0.7026061
+export PATH=$PATH:$ANDROID_HOME/emulator
+export PATH=$PATH:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_HOME/tools/bin
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+```
+
+Also we need to make sure we have java runtime environment (JRE) installed. We need a keytool utility from there.
+
+To make sure it's present type this command: `ls /usr/lib/jvm/default/bin/ | grep keytool`
+
+_But please be aware that your path may vary._ The above path is for arch-based linux.
+
+If not, install JRE accordingly to your operating system:  
+Examples:
+
+* Ubuntu: `sudo apt install default-jdk`
+* Manjaro (Arch): `sudo pacman -S jre11-openjdk-headless jre11-openjdk jdk11-openjdk openjdk11-doc openjdk11-src`
 
 Install necessary rustup targets by running the following command:
 
