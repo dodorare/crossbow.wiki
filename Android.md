@@ -4,10 +4,10 @@ Pre-requirements:
 
 * Installed `creator` command-line tool
 * Cloned `creator-rs` repository (for `paint` project example)
-* Installed Android [SDK](https://developer.android.com/games/sdk) and [NDK](https://developer.android.com/ndk/guides)
+* Installed Android [SDK](https://developer.android.com/studio) and [NDK](https://developer.android.com/ndk/guides)
 * Installed [platform-tools](https://developer.android.com/studio/releases/platform-tools.html)
 
-For the project to work properly we need to make sure that android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`.
+For the project to work properly, we need to make sure that Android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`.
 
 For that edit __~/.bash_profile__ or __~/.bashrc__ files so they contain those lines:
 
@@ -22,11 +22,11 @@ export PATH=$PATH:$ANDROID_HOME/tools/bin
 export PATH=$PATH:$ANDROID_HOME/platform-tools
 ```
 
-Also we need to make sure we have java runtime environment (JRE) installed. We need a keytool utility from there.
+Also, we need to make sure we have a java runtime environment (JRE) installed. We need a key tool utility from there.
 
 To make sure it's present type this command: `ls /usr/lib/jvm/default/bin/ | grep keytool`
 
-_But please be aware that your path may vary._ The above path is for arch-based linux.
+_But please be aware that your path may vary._ The above path is for arch-based Linux.
 
 If not, install JRE accordingly to your operating system:  
 Examples:
