@@ -26,6 +26,11 @@ rustup target add aarch64-apple-ios x86_64-apple-ios
 rustup target add armv7-apple-ios armv7s-apple-ios i386-apple-ios
 ```
 
+Install `ios-deploy` for installing your app on iPhone:
+```sh
+brew install ios-deploy
+```
+
 Install `Xcode` from [App Store](https://apps.apple.com/us/app/xcode/id497799835).
 
 <img alt="Xcode installation" src="https://i.imgur.com/2RhOz1t.png" width="400px"></img>
