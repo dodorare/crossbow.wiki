@@ -66,7 +66,7 @@ OPTIONS:
                                  name/feature-name` syntax. This flag may be specified
                                  multiple times, which enables all specified features
 
-        --target <target>...            Build for the given android architecture. Supported targets
+        --target <target>...             Build for the given android architecture. Supported targets
                                  are: `armv7-linux-androideabi`, `aarch64-linux-android`, `i686-
                                  linux-android`, `x86_64-linux-android` [default: aarch64-linux-
                                  android]
