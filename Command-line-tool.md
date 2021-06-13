@@ -1,4 +1,4 @@
-The `creator` command-line tool's goal is to simplify rust-developers lives by encapsulating boring stuff of Android and iOS build processes.
+The **creator** is command-line tool that encapsulats boring stuff of **Android** and **iOS** and helps rust-developers to create and maintain applications and libraries written in **rust** language.
 
 ### Installation:
 
