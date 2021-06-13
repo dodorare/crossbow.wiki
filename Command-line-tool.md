@@ -17,7 +17,7 @@ More information about how to set up the environment in the **Android setup** an
 ## Syntax
 
 ```sh
-creator <sub-command> [flags] [options]
+creator <SUBCOMMAND> [FLAGS] [OPTIONS]
 ```
 
 <pre>
@@ -41,14 +41,28 @@ OPTIONS:
 </pre>
 
 ```sh
-creator build <sub-command> [flags] [options]
+creator build android [FLAGS] [OPTIONS]
 ```
 
+<pre>
+FLAGS:
+        --all-features           Activate all available features of selected package
+    -h, --help                   Prints help information
+        --no-default-features    Do not activate the `default` feature of the current directory's
+                                 package
+        --release                Build optimized artifact with the `release` profile
+    -V, --version                Prints version information
 
-| Sub-command | Description   |
-| ------------- | ------------- |
-| build | Starts a process of building/packaging/signing of the rust crate |
-| run | Executes **build** command and then deploy and launches the application on the device/emulator |
-| new | Creates a new Cargo package in the given directory. Project will be ready to build with `creator` |
-| log | Attach logger to device with running application |
-| help | Prints this message or the help of the given subcommand(s) |
+OPTIONS:
+        --example <example>          Build the specified example
+        --features <features>...     Space or comma separated list of features to activate. These
+                                     features only apply to the current directory's package.
+                                     Features of direct dependencies may be enabled with `<dep-
+                                     name>/<feature-name>` syntax. This flag may be specified
+                                     multiple times, which enables all specified features
+        --target <target>...         Build for the given android architecture. Supported targets
+                                     are: `armv7-linux-androideabi`, `aarch64-linux-android`, `i686-
+                                     linux-android`, `x86_64-linux-android` [default: aarch64-linux-
+                                     android]
+        --target-dir <target-dir>    Directory for generated artifact and intermediate files
+</pre>
