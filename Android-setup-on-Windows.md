@@ -1,19 +1,24 @@
 ### Install Android Studio
 
 1. Download and install [Android Studio](https://developer.android.com/studio).
-2. Start Android Studio, and go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Command-line Tools, and Android SDK Build-Tools, which are required by Creator when developing for Android.
+2. Start Android Studio, and go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Command-line Tools, Android SDK Build-Tools, and Android SDK Platform-tools, which are required by Creator when developing for Android.
 
 ### Add environment variables
 
 Take these steps to add Android-related environment variables:
 
 * From the Start search bar, enter ‘env’ and select **Edit environment variables for your account**.
-* Add `ANDROID_NDK_ROOT` veriable to `<path_to_sdk>\Sdk\ndk\<version>` (ex. `C:\Users\username\AppData\Local\Android\Sdk\ndk\22.1.7171670`).
-* Add `ANDROID_SDK_ROOT` veriable to `<path_to_sdk>\Sdk` (ex. `C:\Users\username\AppData\Local\Android\Sdk`).
+* Add `ANDROID_NDK_ROOT` veriable with value `<path_to_sdk>\Sdk\ndk\<version>`. (ex. `C:\Users\username\AppData\Local\Android\Sdk\ndk\22.1.7171670`)
+* Add `ANDROID_SDK_ROOT` veriable with value `<path_to_sdk>\Sdk`. (ex. `C:\Users\username\AppData\Local\Android\Sdk`)
 * Add `<path_to_sdk>\Sdk\platform-tools` to `PATH` veriable.
 * Add `<path_to_sdk>\Sdk\tools` to `PATH` veriable.
 * Add `<path_to_sdk>\Sdk\tools\bin` to `PATH` veriable.
 * Add `<path_to_sdk>\Sdk\emulator` to `PATH` veriable.
+
+Also, we need to make sure we have a java runtime environment (JRE) installed. We need a key tool utility from there. <br/>
+To make sure it's present type this command: `keytool -h`
+
+* Add `<path_to_jre>\bin` to `PATH` veriable. (ex. `C:\Program Files\Android\Android Studio\jre\bin`)
 
 You have to close and reopen any existing console windows for these changes to take effect.
 
@@ -37,4 +42,14 @@ To prepare to run and test your Flutter app on the Android emulator, follow thes
 6. Verify the AVD configuration is correct, and select **Finish**. (For details on the above steps, see [`Managing AVDs`](https://developer.android.com/studio/run/managing-avds))
 7. In Android Virtual Device Manager, click Run in the toolbar. The emulator starts up and displays the default canvas for your selected OS version and device.
 
+### Install necessary rustup targets
+
+Run the following command:
+
+```sh
+rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android
+```
+
+### Next step
+[`First application`](https://github.com/creator-rs/creator/wiki/First-application) with Creator
 
