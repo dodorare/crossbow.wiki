@@ -16,6 +16,14 @@ More information about how to set up the environment in the **Android setup** an
 
 ## Syntax
 
+To see the complete documentation for each command/subcommand you can write:
+```
+creator -h
+creator build android -h
+creator run android -h
+# ... etc.
+```
+
 ### Command `creator`
 
 ```sh
