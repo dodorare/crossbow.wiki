@@ -17,3 +17,8 @@
 
 * [Command-line tool](https://github.com/creator-rs/creator/wiki/Command-line-tool)
 * [Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Linux)
+
+**Install Docker**
+
+* [Command-line tool](https://github.com/creator-rs/creator/wiki/Command-line-tool)
+* [Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Docker)
