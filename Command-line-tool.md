@@ -24,7 +24,7 @@ creator <sub-command> [flags] [options]
 | Sub-command | Description   |
 | ------------- | ------------- |
 | build | Starts the process of building/packaging/signing of the rust crate  |
-| run | Executes build command and then deploy and launches the application on the device/emulator |
+| run | Executes `build` command and then deploy and launches the application on the device/emulator |
 | new | Content Cell  |
 | log | Content Cell  |
 | help| Prints this message or the help of the given subcommand(s)|
