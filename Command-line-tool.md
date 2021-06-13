@@ -94,8 +94,8 @@ OPTIONS:
         --example <example>                    Build the specified example
         --features <features>...
             Space or comma separated list of features to activate. These features only apply to the
-            current directory's package. Features of direct dependencies may be enabled with `<dep-
-            name>/<feature-name>` syntax. This flag may be specified multiple times, which enables
+            current directory's package. Features of direct dependencies may be enabled with `dep-
+            name/feature-name` syntax. This flag may be specified multiple times, which enables
             all specified features
 
         --identity <identity>
