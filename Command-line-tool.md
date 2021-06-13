@@ -16,6 +16,8 @@ More information about how to set up the environment in the **Android setup** an
 
 ## Syntax
 
+### Command `creator`
+
 ```sh
 creator <SUBCOMMAND> [FLAGS] [OPTIONS]
 ```
@@ -39,6 +41,8 @@ FLAGS:
 OPTIONS:
     -c, --current-dir <current-dir>    The current directory where to run all commands
 </pre>
+
+### Command `creator build android`
 
 ```sh
 creator build android [FLAGS] [OPTIONS]
