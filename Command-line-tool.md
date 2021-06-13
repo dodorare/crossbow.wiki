@@ -1,4 +1,4 @@
-The **creator** is command-line tool that encapsulats boring stuff of **Android** and **iOS** build/packaging processes and helps mobile developers to create and maintain applications and libraries written in **rust** language.
+The **creator** is command-line tool that encapsulats boring stuff of **Android** and **iOS** build/packaging processes and helps mobile developers to create and maintain applications written in **rust** language.
 
 ### Installation:
 
