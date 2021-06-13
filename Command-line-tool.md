@@ -107,6 +107,7 @@ OPTIONS:
             `~/Library/MobileDevice/Provisioning\ Profiles/`
 
         --profile-path <profile-path>          Absolute path to provisioning profile
+
         --target <target>...
             Build for the given apple architecture. Supported targets are: 'aarch64-apple-ios`,
             `armv7-apple-ios`, `armv7s-apple-ios`, `i386-apple-ios`, `x86_64-apple-ios` [default:
