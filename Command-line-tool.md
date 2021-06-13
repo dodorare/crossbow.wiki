@@ -30,10 +30,10 @@ creator <sub-command> [flags] [options]
 | help | Prints this message or the help of the given subcommand(s) |
 
 FLAGS:
-    -h, --help       Prints help information
-    -q, --quiet      No output printed to stdout
-    -v, --verbose    A level of verbosity, and can be used multiple times
-    -V, --version    Prints version information
+-h, --help       Prints help information
+-q, --quiet      No output printed to stdout
+-v, --verbose    A level of verbosity, and can be used multiple times
+-V, --version    Prints version information
 
 OPTIONS:
     -c, --current-dir <current-dir>    The current directory where to run all commands
