@@ -58,8 +58,8 @@ FLAGS:
     -V, --version                Prints version information
 
 OPTIONS:
-        --example <example>                Build the specified example
-        --features <features>...           Space or comma separated list of features to activate. These
+        --example <example>               Build the specified example
+        --features <features>...         Space or comma separated list of features to activate. These
                                  features only apply to the current directory's package.
                                  Features of direct dependencies may be enabled with `dep-
                                  name/feature-name` syntax. This flag may be specified
@@ -68,5 +68,5 @@ OPTIONS:
                                  are: `armv7-linux-androideabi`, `aarch64-linux-android`, `i686-
                                  linux-android`, `x86_64-linux-android` [default: aarch64-linux-
                                  android]
-        --target-dir <target-dir>          Directory for generated artifact and intermediate files
+        --target-dir <target-dir>            Directory for generated artifact and intermediate files
 </pre>
