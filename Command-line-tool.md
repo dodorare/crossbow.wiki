@@ -14,7 +14,7 @@ More information about how to set up the environment in the **Android setup** an
 
 ---
 
-## `creator` syntax
+## Syntax
 
 ```sh
 creator <sub-command> [flags] [options]
@@ -29,10 +29,17 @@ creator <sub-command> [flags] [options]
 | log | Attach logger to device with running application |
 | help | Prints this message or the help of the given subcommand(s) |
 
-### `creator build android` syntax
+FLAGS:
+    -h, --help       Prints help information
+    -q, --quiet      No output printed to stdout
+    -v, --verbose    A level of verbosity, and can be used multiple times
+    -V, --version    Prints version information
+
+OPTIONS:
+    -c, --current-dir <current-dir>    The current directory where to run all commands
 
 ```sh
-creator <sub-command> [flags] [options]
+creator build <sub-command> [flags] [options]
 ```
 
 
