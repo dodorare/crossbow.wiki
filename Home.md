@@ -1,29 +1,7 @@
 # Creator Wiki
 
-## The `creator` command-line tool
+Welcome to the `creator` wiki! The main purpose of this documentation is to help mobile developer set up the environment for our utility to work correctly.
 
-The `creator` command-line tool's goal is to simplify rust-developers lives by encapsulating boring stuff of Android and iOS build processes.
+Depending on the platform you are using, you can select the section you need. 
 
-### Installation:
-
-```sh
-cargo install --git=https://github.com/creator-rs/creator cargo-creator
-```
-
-Please note that for the correct work of the tool, you need to set up a development environment (ex. install some libraries and tools - such as `Android SDK`, `Android NDK`, `XCode`, etc).
-More information about how to set up the environment in the `Android` and `Apple` wiki pages.
-
-### Here’s how you might use the `creator` tool to build an app:
-
-```sh
-cd my-rust-app
-creator build android
-# or
-creator build apple
-```
-
-### To view all commands that `creator` supports:
-
-```sh
-creator -h
-```
+Our tool requires Xcode or Android Studio to get started. If you already have one of these tools installed, you should be able to get up and running within a few minutes. If they are not installed, you should expect to spend about an hour installing and configuring them.
