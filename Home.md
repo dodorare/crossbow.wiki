@@ -1,4 +1,4 @@
-![](/.github/assets/splash.png)
+![](https://github.com/creator-rs/creator/blob/master/.github/assets/splash.png)
 
 **Welcome to creator wiki!** The main purpose of this documentation is to help mobile developer setup the environment for our utility to work correctly. Depending on the platform you are using, you can select the section of our wiki.
 
