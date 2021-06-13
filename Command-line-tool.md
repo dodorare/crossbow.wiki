@@ -14,4 +14,16 @@ More information about how to set up the environment in the **Android setup** an
 
 ---
 
-### 
+### Syntax
+
+```sh
+creator <sub-command> [flags] [options]
+```
+
+
+| Sub-command   | Description   |
+| ------------- | ------------- |
+| build  | Content Cell  |
+| run  | Content Cell  |
+| new | Content Cell  |
+| log | Content Cell  |
