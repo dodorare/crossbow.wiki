@@ -16,12 +16,11 @@ More information about how to set up the environment in the **Android setup** an
 
 ## Syntax
 
-To see the complete documentation for each command/subcommand you can write:
+To see the complete documentation for each command/subcommand you can write `-h` or `--help`:
 ```
 creator -h
 creator build android -h
 creator run android -h
-# ... etc.
 ```
 
 ### Command `creator`
@@ -98,8 +97,8 @@ FLAGS:
     -V, --version                Prints version information
 
 OPTIONS:
-        --bin <bin>                            Specify custom cargo binary
-        --example <example>                    Build the specified example
+        --bin <bin>                      Specify custom cargo binary
+        --example <example>                 Build the specified example
         --features <features>...
             Space or comma separated list of features to activate. These features only apply to the
             current directory's package. Features of direct dependencies may be enabled with `dep-
