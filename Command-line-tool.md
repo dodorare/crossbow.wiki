@@ -29,14 +29,16 @@ creator <sub-command> [flags] [options]
 | log | Attach logger to device with running application |
 | help | Prints this message or the help of the given subcommand(s) |
 
-FLAGS:<br />
-* -h, --help       Prints help information<br />
-* -q, --quiet      No output printed to stdout<br />
-* -v, --verbose    A level of verbosity, and can be used multiple times<br />
-* -V, --version    Prints version information<br />
+<pre>
+FLAGS:
+    -h, --help       Prints help information
+    -q, --quiet      No output printed to stdout
+    -v, --verbose    A level of verbosity, and can be used multiple times
+    -V, --version    Prints version information
 
 OPTIONS:
     -c, --current-dir <current-dir>    The current directory where to run all commands
+</pre>
 
 ```sh
 creator build <sub-command> [flags] [options]
