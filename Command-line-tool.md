@@ -1,5 +1,3 @@
-## The `creator` command-line tool
-
 The `creator` command-line tool's goal is to simplify rust-developers lives by encapsulating boring stuff of Android and iOS build processes.
 
 ### Installation:
