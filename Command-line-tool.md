@@ -97,31 +97,27 @@ FLAGS:
     -V, --version                Prints version information
 
 OPTIONS:
-        --bin <bin>                      Specify custom cargo binary
-        --example <example>                 Build the specified example
-        --features <features>...
-            Space or comma separated list of features to activate. These features only apply to the
-            current directory's package. Features of direct dependencies may be enabled with `dep-
-            name/feature-name` syntax. This flag may be specified multiple times, which enables
-            all specified features
+        --bin <bin>                   Specify custom cargo binary
+        --example <example>               Build the specified example
 
-        --identity <identity>
-            The id of the identity used for signing. It won't start the signing process until you
-            provide this flag
+        --features <features>...           Space or comma separated list of features to activate. These features only apply to the
+                                 current directory's package. Features of direct dependencies may be enabled with `dep-
+                                 name/feature-name` syntax. This flag may be specified multiple times, which enables
+                                 all specified features
 
-        --profile-name <profile-name>
-            Provisioning profile name to find in this directory:
-            `~/Library/MobileDevice/Provisioning\ Profiles/`
+        --identity <identity>              The id of the identity used for signing. It won't start the signing process until you
+                                 provide this flag
+
+        --profile-name <profile-name>          Provisioning profile name to find in this directory:
+                                 `~/Library/MobileDevice/Provisioning\ Profiles/`
 
         --profile-path <profile-path>          Absolute path to provisioning profile
 
-        --target <target>...
-            Build for the given apple architecture. Supported targets are: 'aarch64-apple-ios`,
-            `armv7-apple-ios`, `armv7s-apple-ios`, `i386-apple-ios`, `x86_64-apple-ios` [default:
-            aarch64-apple-ios]
+        --target <target>...             Build for the given apple architecture. Supported targets are: 'aarch64-apple-ios`,
+                                 `armv7-apple-ios`, `armv7s-apple-ios`, `i386-apple-ios`, `x86_64-apple-ios` [default:
+                                 aarch64-apple-ios]
 
-        --target-dir <target-dir>
-            Directory for generated artifact and intermediate files
+        --target-dir <target-dir>            Directory for generated artifact and intermediate files
 
-        --team-identifier <team-identifier>    The team identifier of your signing identity
+        --team-identifier <team-identifier>       The team identifier of your signing identity
 </pre>
