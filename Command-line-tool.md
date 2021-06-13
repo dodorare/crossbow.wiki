@@ -29,11 +29,11 @@ creator <sub-command> [flags] [options]
 | log | Attach logger to device with running application |
 | help | Prints this message or the help of the given subcommand(s) |
 
-FLAGS:&nbsp;
--h, --help       Prints help information&nbsp;
--q, --quiet      No output printed to stdout&nbsp;
--v, --verbose    A level of verbosity, and can be used multiple times&nbsp;
--V, --version    Prints version information&nbsp;
+FLAGS:<br />
+-h, --help       Prints help information<br />
+-q, --quiet      No output printed to stdout<br />
+-v, --verbose    A level of verbosity, and can be used multiple times<br />
+-V, --version    Prints version information<br />
 
 OPTIONS:
     -c, --current-dir <current-dir>    The current directory where to run all commands
