@@ -21,9 +21,10 @@ creator <sub-command> [flags] [options]
 ```
 
 
-| Sub-command   | Description   |
+| Sub-command | Description   |
 | ------------- | ------------- |
-| build  | Content Cell  |
-| run  | Content Cell  |
+| build | Starts the process of building/packaging/signing of the rust crate  |
+| run | Starts the process of building/packaging/signing of the rust crate and then launches the application on the device |
 | new | Content Cell  |
 | log | Content Cell  |
+| help| Prints this message or the help of the given subcommand(s)|
