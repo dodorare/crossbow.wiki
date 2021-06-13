@@ -23,7 +23,7 @@ creator <sub-command> [flags] [options]
 
 | Sub-command | Description   |
 | ------------- | ------------- |
-| build | Starts a process of **building/packaging/signing** of the rust crate |
+| build | Starts a process of building/packaging/signing of the rust crate |
 | run | Executes **build** command and then deploy and launches the application on the device/emulator |
 | new | Creates a new Cargo package in the given directory. Project will be ready to build with `creator` |
 | log | Attach logger to device with running application |
