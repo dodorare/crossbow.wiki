@@ -20,16 +20,16 @@ More information about how to set up the environment in the **Android setup** an
 creator <sub-command> [flags] [options]
 ```
 
-
-| Sub-command | Description   |
-| ------------- | ------------- |
-| build | Starts a process of building/packaging/signing of the rust crate |
-| run | Executes **build** command and then deploy and launches the application on the device/emulator |
-| new | Creates a new Cargo package in the given directory. Project will be ready to build with `creator` |
-| log | Attach logger to device with running application |
-| help | Prints this message or the help of the given subcommand(s) |
-
 <pre>
+SUBCOMMANDS:
+    build    Starts the process of building/packaging/signing of the rust crate
+    help     Prints this message or the help of the given subcommand(s)
+    log      Attach logger to device with running application
+    new      Creates a new Cargo package in the given directory. Project will be ready to build
+             with `creator`
+    run      Executes `build` command and then deploy and launches the application on the
+             device/emulator
+
 FLAGS:
     -h, --help       Prints help information
     -q, --quiet      No output printed to stdout
