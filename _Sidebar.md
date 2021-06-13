@@ -5,14 +5,15 @@
 **Install Windows**
 
 * [Command-line tool](https://github.com/creator-rs/creator/wiki/Command-line-tool)
-* [Get started Android](https://github.com/creator-rs/creator/wiki/Get-started-Android)
+* [Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Windows)
 
 **Install MacOS**
 
 * [Command-line tool](https://github.com/creator-rs/creator/wiki/Command-line-tool)
-* [Get started Android](https://github.com/creator-rs/creator/wiki/Get-started-Android)
+* [Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-MacOS)
+* [iOS setup](https://github.com/creator-rs/creator/wiki/iOS-setup-on-MacOS)
 
 **Install Linux**
 
 * [Command-line tool](https://github.com/creator-rs/creator/wiki/Command-line-tool)
-* [Get started Android](https://github.com/creator-rs/creator/wiki/Get-started-Android)
+* [Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Linux)
