@@ -17,13 +17,13 @@ docker pull ghcr.io/creator-rs/android:latest
 Run the following command at the root of this project:
 
 ```sh
-docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/paint ghcr.io/creator-rs/android creator build android --release
+docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/3d ghcr.io/creator-rs/android creator build android --release
 ```
 
 Install APK on connected Android phone via USB:
 
 ```sh
-adb install ./target/android/release/Creator Paint.apk
+adb install ./target/android/release/Creator 3D.apk
 ```
 
-Or transfer APK file `./target/android/release/Creator Paint.apk` to your phone with any messenger or any file-hosting application.
+Or transfer APK file `./target/android/release/Creator 3D.apk` to your phone with any messenger or any file-hosting application.
