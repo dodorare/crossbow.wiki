@@ -9,16 +9,17 @@ cargo install cargo-generate
 Then you can create a new project:
 
 ```sh
-creator new project-name --template bevy
+creator new project-name
+# creator new project-name --template bevy
 ```
 
 All supported templates you can watch [`here`](https://github.com/creator-rs/creator-templates) (each branch = template).
 
 ### Build an application
 
-Let's build our first Creator application.
+Let's build and run our first Creator application.
 
 ```sh
 # cd project-name
-creator build android
+creator run android
 ```
