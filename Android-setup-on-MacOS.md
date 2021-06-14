@@ -1,39 +1,30 @@
 ### Install Android Studio
 
 1. Download and install [Android Studio](https://developer.android.com/studio).
-2. Start Android Studio, and go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Command-line Tools, Android SDK Build-Tools, and Android SDK Platform-tools, which are required by Creator when developing for Android.
+2. Start Android Studio, and go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Command-line Tools, Android SDK Build-Tools, and Android SDK Platform-tools required by Creator when developing for Android.
 
 ### Add environment variables
 
 We need to make sure that Android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`.
 
-For that edit __~/.bash_profile__ or __~/.bashrc__ files so they contain those lines:
+For that edit __~/.bash_profile__/__~/.bashrc__ or __~/.zshrc__ files so they contain those lines:
 
 ```
 source "$HOME/.cargo/env"
-export ANDROID_HOME=$HOME/Android/Sdk
 export ANDROID_SDK_ROOT=$HOME/Android/Sdk
-export ANDROID_NDK_ROOT=$HOME/Android/Sdk/ndk/22.0.7026061
-export PATH=$PATH:$ANDROID_HOME/emulator
-export PATH=$PATH:$ANDROID_HOME/tools
-export PATH=$PATH:$ANDROID_HOME/tools/bin
-export PATH=$PATH:$ANDROID_HOME/platform-tools
+export ANDROID_NDK_ROOT=$ANDROID_SDK_ROOT/ndk/22.0.7026061
+export PATH=$PATH:$ANDROID_SDK_ROOT/emulator
+export PATH=$PATH:$ANDROID_SDK_ROOT/tools
+export PATH=$PATH:$ANDROID_SDK_ROOT/tools/bin
+export PATH=$PATH:$ANDROID_SDK_ROOT/platform-tools
 ```
 
-Also, we need to make sure we have a java runtime environment (JRE) installed. We need a key tool utility from there. <br/>
-To make sure it's present type this command: `ls /usr/lib/jvm/default/bin/ | grep keytool`
-
-_But please be aware that your path may vary._ The above path is for arch-based Linux.
-
-If not, install JRE accordingly to your operating system:  
-Examples:
-
-* Ubuntu: `sudo apt install default-jdk`
-* Manjaro (Arch): `sudo pacman -S jre11-openjdk-headless jre11-openjdk jdk11-openjdk openjdk11-doc openjdk11-src`
+Also, we need to make sure we have a java runtime environment (JRE) installed. We will need a key tool utility from there. <br/>
+To make sure it's present type this command: `ls /usr/lib/jvm/default/bin/ | grep keytool` or add to your `PATH` env var.
 
 ### Set up your Android device
 
-To prepare to run your Creator app on an Android device, you need an Android device running Android 4.1 (API level 16) or higher.
+To prepare to run your `Creator` app on an Android device, you need an Android device running Android 4.1 (API level 16) or higher.
 
 1. Enable **Developer options** and **USB debugging** on your device. Detailed instructions are available in the [Android documentation](https://developer.android.com/studio/debug/dev-options).
 2. Using a USB cable, plug your phone into your computer. If prompted on your device, authorize your computer to access your device.
