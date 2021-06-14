@@ -1,4 +1,4 @@
-### Metadata configuration
+### Сonfiguration through metadata 
 
 The easiest way to configure a project is with metadata. Here's a good example:
 
@@ -32,7 +32,7 @@ apple_assets = "assets"
 apple_res = "res/apple"
 ```
 
-### Separate config files
+### Сonfiguration through separate files
 
 But sometimes you need to configure something more complex. For such cases, a more suitable way is to use separate `AndroidManifest.xml` or/and `Info.plist` files.
 
