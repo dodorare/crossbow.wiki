@@ -3,6 +3,7 @@
 * [Home](https://github.com/creator-rs/creator/wiki)
 * [Command-line tool](https://github.com/creator-rs/creator/wiki/Command-line-tool)
 * [Hello world!](https://github.com/creator-rs/creator/wiki/Hello-world!)
+* [Project configuration](https://github.com/creator-rs/creator/wiki/Project-configuration)
 
 **Install Windows**
 
