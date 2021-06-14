@@ -5,22 +5,31 @@
 
 ### Add environment variables
 
-Take these steps to add Android-related environment variables:
+We need to make sure that Android-related environment variables are set in `PATH`, `ANDROID_SDK_ROOT`, and `ANDROID_NDK_ROOT`.
 
-* From the Start search bar, enter ‘env’ and select **Edit environment variables for your account**.
-* Add `ANDROID_NDK_ROOT` veriable with value `<path_to_sdk>\Sdk\ndk\<version>`. (ex. `C:\Users\username\AppData\Local\Android\Sdk\ndk\22.1.7171670`)
-* Add `ANDROID_SDK_ROOT` veriable with value `<path_to_sdk>\Sdk`. (ex. `C:\Users\username\AppData\Local\Android\Sdk`)
-* Add `<path_to_sdk>\Sdk\platform-tools` to `PATH` veriable.
-* Add `<path_to_sdk>\Sdk\tools` to `PATH` veriable.
-* Add `<path_to_sdk>\Sdk\tools\bin` to `PATH` veriable.
-* Add `<path_to_sdk>\Sdk\emulator` to `PATH` veriable.
+For that edit __~/.bash_profile__ or __~/.bashrc__ files so they contain those lines:
+
+```
+source "$HOME/.cargo/env"
+export ANDROID_HOME=$HOME/Android/Sdk
+export ANDROID_SDK_ROOT=$HOME/Android/Sdk
+export ANDROID_NDK_ROOT=$HOME/Android/Sdk/ndk/22.0.7026061
+export PATH=$PATH:$ANDROID_HOME/emulator
+export PATH=$PATH:$ANDROID_HOME/tools
+export PATH=$PATH:$ANDROID_HOME/tools/bin
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+```
 
 Also, we need to make sure we have a java runtime environment (JRE) installed. We need a key tool utility from there. <br/>
-To make sure it's present type this command: `keytool -h`
+To make sure it's present type this command: `ls /usr/lib/jvm/default/bin/ | grep keytool`
 
-* If command above fails, add `<path_to_jre>\bin` to `PATH` environment veriable. (ex. `C:\Program Files\Android\Android Studio\jre\bin`)
+_But please be aware that your path may vary._ The above path is for arch-based Linux.
 
-You have to close and reopen any existing console windows for these changes to take effect.
+If not, install JRE accordingly to your operating system:  
+Examples:
+
+* Ubuntu: `sudo apt install default-jdk`
+* Manjaro (Arch): `sudo pacman -S jre11-openjdk-headless jre11-openjdk jdk11-openjdk openjdk11-doc openjdk11-src`
 
 ### Set up your Android device
 
