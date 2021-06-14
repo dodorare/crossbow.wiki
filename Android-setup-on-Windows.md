@@ -18,7 +18,7 @@ Take these steps to add Android-related environment variables:
 Also, we need to make sure we have a java runtime environment (JRE) installed. We need a key tool utility from there. <br/>
 To make sure it's present type this command: `keytool -h`
 
-* Add `<path_to_jre>\bin` to `PATH` veriable. (ex. `C:\Program Files\Android\Android Studio\jre\bin`)
+* If command above fails, add `<path_to_jre>\bin` to `PATH` environment veriable. (ex. `C:\Program Files\Android\Android Studio\jre\bin`)
 
 You have to close and reopen any existing console windows for these changes to take effect.
 
