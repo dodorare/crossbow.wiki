@@ -15,6 +15,48 @@ creator new project-name
 
 All supported templates you can watch [`here`](https://github.com/creator-rs/creator-templates) (each branch = template).
 
+### Project overview
+
+Done! The project has been created. Now let's see what the project consists of.
+
+```toml
+# Cargo.toml
+
+[package]
+name = "project-name"
+version = "0.1.0"
+authors = ["olvyko <nice@email.com>"]
+edition = "2018"
+
+[lib]
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+creator = "0.3.9"
+
+[package.metadata]
+icon = "ic_launcher"
+android_res = "res/android"
+apple_res = "res/apple"
+```
+
+```rust
+// lib.rs
+
+#[creator::creator_main]
+pub fn main() {
+    println!("Hello, project-name!");
+}
+```
+
+```rust
+// main.rs
+
+fn main() {
+    project_name::main();
+}
+```
+
 ### Build an application
 
 Let's build and run our first Creator application.
@@ -22,4 +64,6 @@ Let's build and run our first Creator application.
 ```sh
 # cd project-name
 creator run android
+# or
+creator run apple
 ```
