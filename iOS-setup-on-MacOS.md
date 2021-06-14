@@ -60,54 +60,8 @@ Now everything is ready to build your application.
 
 To simplify this example we will create a new cargo project by this command:
 ```sh
-cargo new game
+creator new game --template bevy
 cd game/
-```
-
-Open `Cargo.toml` and write this:
-```toml
-[package]
-name = "game"
-version = "0.0.1"
-authors = ["example <example@gmail.com>"]
-edition = "2018"
-
-[dependencies]
-creator = "0.3"
-bevy = { git = "https://github.com/bevyengine/bevy", rev = "61b181a699ed2b450bebc8c14d96c6af55fa41cf" }
-
-[patch.crates-io]
-cpal = { git = "https://github.com/creator-rs/cpal", branch = "mike-ios" }
-
-[package.metadata.apple]
-build_targets = ["aarch64-apple-ios", "x86_64-apple-ios"]
-
-[package.metadata.apple.info-plist]
-bundle_name = "Game Example"
-bundle_identifier = "com.example.game"
-bundle_executable = "game"
-bundle_development_region = "en"
-bundle_version = "1"
-bundle_info_dictionary_version = "1.0"
-bundle_short_version_string = "1.0"
-bundle_package_type = "APPL"
-launch_storyboard_name = "launch_storyboard_name"
-requires_full_screen = false
-supported_interface_orientations = ["portrait"]
-```
-
-After this write the following code to `main.rs`:
-```rust
-use bevy::prelude::*;
-
-#[creator::creator_main]
-fn main() {
-    println!("Initialization.");
-    App::build()
-        .add_resource(ClearColor(Color::RED))
-        .add_plugins(DefaultPlugins)
-        .run();
-}
 ```
 
 Now run the build command:
