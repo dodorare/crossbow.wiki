@@ -1,5 +1,3 @@
-# Apple setup
-
 ## Setup on macOS:
 
 Install `brew`:
