@@ -18,6 +18,7 @@
 
 * [Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Linux)
 
-**Install Docker**
+**Other tools**
 
-* [Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Docker)
+* [Docker Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Docker)
+* [Fastlane automation setup](https://github.com/creator-rs/creator/wiki/Fastlane-automation)
