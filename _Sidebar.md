@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/creator-rs/creator/wiki)
 * [Command-line tool](https://github.com/creator-rs/creator/wiki/Command-line-tool)
-* [First application](https://github.com/creator-rs/creator/wiki/First-application)
+* [Hello world application](https://github.com/creator-rs/creator/wiki/Hello-world-application)
 
 **Install Windows**
 
