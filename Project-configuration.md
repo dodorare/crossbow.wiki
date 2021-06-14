@@ -13,7 +13,7 @@ edition = "2018"
 
 [dependencies]
 creator = "0.3.9"
-bevy = { git = "https://github.com/TheRawMeatball/bevy", branch = "android-support" }
+bevy = { git = "https://github.com/TheRawMeatball/bevy", rev = "dcdd41611fdf2a19495b07153611473e8f3585a2" }
 
 [lib]
 crate-type = ["lib", "cdylib"]
