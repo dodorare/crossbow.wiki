@@ -67,3 +67,9 @@ creator run android
 # or
 creator run apple
 ```
+
+When the application will deploy on your device, you can attach logger
+```sh
+creator log android
+```
+and you will see the message: `"Hello, project-name!"`
