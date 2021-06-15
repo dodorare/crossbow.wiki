@@ -50,4 +50,4 @@ rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-andro
 ```
 
 ### Next step
-[`First application`](https://github.com/creator-rs/creator/wiki/First-application) with Creator
+[`Hello World! application`](https://github.com/creator-rs/creator/wiki/Hello-World!) with Creator
