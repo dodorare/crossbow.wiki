@@ -12,8 +12,8 @@ authors = ["nice <nice@email.com>"]
 edition = "2018"
 
 [dependencies]
-creator = "0.3.9"
-bevy = { git = "https://github.com/TheRawMeatball/bevy", rev = "dcdd41611fdf2a19495b07153611473e8f3585a2" }
+creator = "0.4.1"
+bevy = { git = "https://github.com/creator-rs/bevy.git", rev = "3ebf26249b698c8379443f73a1cbeb57779e3e6d" }
 
 [lib]
 crate-type = ["lib", "cdylib"]
