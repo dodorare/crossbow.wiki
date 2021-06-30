@@ -64,6 +64,8 @@ Let's build and run our first Creator application.
 ```sh
 # cd project-name
 creator run android
+# if you have an error `unable to find library -lgcc` - try to add this ENV to the command:
+RUSTFLAGS="-L/opt/homebrew/lib/gcc/11/gcc/aarch64-apple-darwin20/11.1.0" creator run android
 # or
 creator run apple
 ```
