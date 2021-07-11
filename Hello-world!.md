@@ -32,7 +32,7 @@ edition = "2018"
 crate-type = ["lib", "cdylib"]
 
 [dependencies]
-creator = "0.3.9"
+creator = "0.4.1"
 
 [package.metadata]
 icon = "ic_launcher"
@@ -64,8 +64,6 @@ Let's build and run our first Creator application.
 ```sh
 # cd project-name
 creator run android
-# if you have an error `unable to find library -lgcc` (appears with NDK 23 beta 3) - try to add this ENV to the command:
-RUSTFLAGS="-L/opt/homebrew/lib/gcc/11/gcc/aarch64-apple-darwin20/11.1.0" creator run android
 # or
 creator run apple
 ```
@@ -75,3 +73,16 @@ When the application will deploy on your device, you can attach logger
 creator log android
 ```
 and you will see the message: `"Hello, project-name!"`
+
+### Error `unable to find library -lgcc`
+
+
+Please note, if you are using the `Rust 1.53.0` and `Android NDK r23-beta3` and up, an error may occur during linking.<br/>
+This error will most likely be [`fixed`](https://github.com/rust-lang/rust/pull/85806) in a new version of the Rust.
+```sh
+error: linking with `~/Android/Sdk/ndk/23.0.7272597/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android30-clang` failed: exit status: 1
+  |
+  = note: ld: error: unable to find library -lgcc
+          clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
+```
+For now, the easiest way to fix it is installing an older version of `Android NDK` (ex. r22).
