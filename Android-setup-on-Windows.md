@@ -8,8 +8,8 @@
 Take these steps to add Android-related environment variables:
 
 * From the Start search bar, enter ‘env’ and select **Edit environment variables for your account**.
-* Add `ANDROID_NDK_ROOT` veriable with value `<path_to_sdk>\Sdk\ndk\<version>`. (ex. `C:\Users\username\AppData\Local\Android\Sdk\ndk\22.1.7171670`)
-* Add `ANDROID_SDK_ROOT` veriable with value `<path_to_sdk>\Sdk`. (ex. `C:\Users\username\AppData\Local\Android\Sdk`)
+* Add `ANDROID_NDK_ROOT` veriable with value `<path_to_sdk>\Sdk\ndk\<version>`.<br/>(ex. `C:\Users\username\AppData\Local\Android\Sdk\ndk\22.1.7171670`)
+* Add `ANDROID_SDK_ROOT` veriable with value `<path_to_sdk>\Sdk`.<br/>(ex. `C:\Users\username\AppData\Local\Android\Sdk`)
 * Add `<path_to_sdk>\Sdk\platform-tools` to `PATH` veriable.
 * Add `<path_to_sdk>\Sdk\tools` to `PATH` veriable.
 * Add `<path_to_sdk>\Sdk\tools\bin` to `PATH` veriable.
