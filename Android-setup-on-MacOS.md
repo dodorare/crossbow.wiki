@@ -1,7 +1,7 @@
 ### Install Android Studio
 
 1. Download and install [Android Studio](https://developer.android.com/studio).
-2. Start Android Studio, and go through the `Android Studio Setup Wizard`. This installs the latest:
+2. Start Android Studio, and go through the `Android Studio Setup Wizard` with the `Custom` option and install the following (or install them in `SDK Manager`):
    - Android SDK
    - NDK (Side by side)
    - Android SDK Command-line Tools
