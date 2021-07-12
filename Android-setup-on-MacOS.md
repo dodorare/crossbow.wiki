@@ -7,9 +7,10 @@
    - Android SDK Command-line Tools
    - Android SDK Build-Tools
    - Android SDK Platform-tools
+3. Download and install java. Can be installed with `brew` through: `brew tap adoptopenjdk/openjdk && brew install --cask adoptopenjdk8`.
 
 Please note, `Android NDK r23-beta3` and up [`do not include libgcc anymore`](https://github.com/android/ndk/wiki/Changelog-r23#changes).
-Since the Rust 1.53.0 still needs `libgcc` to support `Android NDK r23`, an error may occur during linking. This error will most likely be [`fixed`](https://github.com/rust-lang/rust/pull/85806) in a new version of the Rust.
+Since Rust 1.53.0 still needs `libgcc` to support `Android NDK r23`, an error may occur during linking. This error will most likely be [`fixed`](https://github.com/rust-lang/rust/pull/85806) in a new version of the Rust.
 ```sh
 error: linking with `~/Android/Sdk/ndk/23.0.7272597/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android30-clang` 
 failed: exit status: 1
@@ -17,7 +18,7 @@ failed: exit status: 1
   = note: ld: error: unable to find library -lgcc
           clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
 ```
-For now, the easiest way to fix it is installing an older version of `Android NDK` (ex. r22).
+For now, the easiest way to fix it is by installing an older version of `Android NDK` (ex. r22).
 
 ### Add environment variables
 
