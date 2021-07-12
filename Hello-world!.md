@@ -25,7 +25,7 @@ Done! The project has been created. Now let's see what the project consists of.
 [package]
 name = "project-name"
 version = "0.1.0"
-authors = ["nice <nice@email.com>"]
+authors = ["Example <example@nice.com>"]
 edition = "2018"
 
 [lib]
