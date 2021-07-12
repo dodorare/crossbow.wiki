@@ -31,7 +31,6 @@ We need to make sure that Android-related environment variables are set in `PATH
 For that edit __~/.bash_profile__/__~/.bashrc__ or __~/.zshrc__ files so they contain those lines:
 
 ```
-source "$HOME/.cargo/env"
 export ANDROID_SDK_ROOT=$HOME/Android/Sdk
 export ANDROID_NDK_ROOT=$ANDROID_SDK_ROOT/ndk/22.0.7026061
 export PATH=$PATH:$ANDROID_SDK_ROOT/emulator
