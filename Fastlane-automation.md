@@ -11,8 +11,32 @@ After you got familiar with `creator` you can get to the following steps to run 
 3. Setup [XCode](https://github.com/creator-rs/creator/wiki/iOS-setup-on-MacOS) or [Android Studio](https://github.com/creator-rs/creator/wiki/Android-setup-on-Windows) depending on which platform you want to run your workflow.
 4. Create a test project (you can use [our template](https://github.com/creator-rs/creator-templates/tree/fastlane-example)) or add Fastlane to your project.
 5. Install our `fastlane` plugin with the next command `fastlane add_plugin creator`.
-6. Setup [Play Market](https://docs.fastlane.tools/actions/upload_to_play_store/#setup) or [Apple TestFlight](https://docs.fastlane.tools/actions/upload_to_testflight/#usage)/[App Store](https://docs.fastlane.tools/actions/upload_to_app_store/) upload settings and configure remaining variables in `Fastfile`.
-7. Run `fastlane android` or `fastlane ios`.
+
+## Setup for Play Market
+
+1. Open [Google Play Console](https://play.google.com/console) (you will need a developer account for this).
+2. Click on the button "Create app" ![Create app](https://i.imgur.com/2IYrMqV.png) and specify your application data in the form.
+3. Generate signing key through Android Studio as shown in [this official tutorial](https://developer.android.com/studio/publish/app-signing#sign-apk).
+5. Generate a "Play Store Json Key" for Fastlane as shown [here](https://docs.fastlane.tools/actions/upload_to_play_store/#setup).
+6. Configure corresponding variables in `fastlane/Fastfile` file.
+
+<!---
+## Setup for Apple TestFlight
+1. [Apple TestFlight](https://docs.fastlane.tools/actions/upload_to_testflight/#usage)/[App Store](https://docs.fastlane.tools/actions/upload_to_app_store/) upload settings and configure remaining variables in `Fastfile`.
+-->
+
+## Run lane
+
+To run our Fastlane pipeline just call `fastlane android` or `fastlane ios` at the root of the project.
+
+Please note, Fastlane will ask you to log in on the first run to configure the setup.
+
+## See results
+
+After the successful finish of publishing as an internal testing draft, you should see your release on the `Google Play Console`. Find section "Testing" and click on the "Internal testing". You will see something like this:
+
+![Internal testing](https://i.imgur.com/2DTnidE.png)
+
 
 Feel free to add some other lanes to fill your needs, here's the [full list](http://docs.fastlane.tools/actions/) of them.
 
