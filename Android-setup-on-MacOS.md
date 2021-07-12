@@ -7,7 +7,11 @@
    - Android SDK Command-line Tools
    - Android SDK Build-Tools
    - Android SDK Platform-tools
-3. Download and install java. Can be installed with `brew` through: `brew tap adoptopenjdk/openjdk && brew install --cask adoptopenjdk8`.
+3. Download and install java. Can be installed with `brew` through:
+```sh
+brew tap adoptopenjdk/openjdk
+brew install --cask adoptopenjdk8
+```
 
 Please note, `Android NDK r23-beta3` and up [`do not include libgcc anymore`](https://github.com/android/ndk/wiki/Changelog-r23#changes).
 Since Rust 1.53.0 still needs `libgcc` to support `Android NDK r23`, an error may occur during linking. This error will most likely be [`fixed`](https://github.com/rust-lang/rust/pull/85806) in a new version of the Rust.
