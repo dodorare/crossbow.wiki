@@ -43,7 +43,7 @@ apple_res = "res/apple"
 ```rust
 // lib.rs
 
-#[creator::creator_main]
+#[crossbow::crossbundle_main]
 pub fn main() {
     println!("Hello, project-name!");
 }
