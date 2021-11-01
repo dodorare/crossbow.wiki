@@ -12,7 +12,7 @@ authors = ["Example <example@nice.com>"]
 edition = "2018"
 
 [dependencies]
-creator = "0.4.1"
+crossbow = "0.1.0"
 
 [lib]
 crate-type = ["lib", "cdylib"]
