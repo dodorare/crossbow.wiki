@@ -10,7 +10,7 @@ Then you can create a new project:
 
 ```sh
 crossbundle new project-name
-# crossbundlenew project-name --template bevy
+# crossbundle new project-name --template bevy
 ```
 
 All supported templates you can watch [`here`](https://github.com/dodorare/crossbundle-templates) (each branch = template).
