@@ -1,9 +1,9 @@
-The **creator** is a command-line tool that encapsulates boring stuff of **Android** and **iOS** build/packaging processes and helps mobile developers to create and maintain applications written in **rust** programming language.
+The **crossbundle** is a command-line tool that encapsulates boring stuff of **Android** and **iOS** build/packaging processes and helps mobile developers to create and maintain applications written in **rust** programming language.
 
 ## Installation:
 
 ```sh
-cargo install --git=https://github.com/creator-rs/creator cargo-creator
+cargo install --git=https://github.com/dodorare/crossbow crossbundle
 ```
 
 ---
@@ -18,15 +18,15 @@ More information about how to set up the environment in the **Android setup** an
 
 To see the complete documentation for each command/subcommand you can write `-h` or `--help`:
 ```
-creator -h
-creator build android -h
-creator run android -h
+crossbundle -h
+crossbundle build android -h
+crossbundle run android -h
 ```
 
-### Command `creator`
+### Command `crossbundle`
 
 ```sh
-creator <SUBCOMMAND> [FLAGS] [OPTIONS]
+crossbundle <SUBCOMMAND> [FLAGS] [OPTIONS]
 ```
 
 <pre>
@@ -35,7 +35,7 @@ SUBCOMMANDS:
     help     Prints this message or the help of the given subcommand(s)
     log      Attach logger to device with running application
     new      Creates a new Cargo package in the given directory. Project will be ready to build
-             with `creator`
+             with `crossbundle`
     run      Executes `build` command and then deploy and launches the application on the
              device/emulator
 
@@ -49,10 +49,10 @@ OPTIONS:
     -c, --current-dir <current-dir>    The current directory where to run all commands
 </pre>
 
-### Command `creator build android`
+### Command `crossbundle build android`
 
 ```sh
-creator build android [FLAGS] [OPTIONS]
+crossbundle build android [FLAGS] [OPTIONS]
 ```
 
 <pre>
@@ -81,10 +81,10 @@ OPTIONS:
         --target-dir <target-dir>            Directory for generated artifact and intermediate files
 </pre>
 
-### Command `creator build apple`
+### Command `crossbundle build apple`
 
 ```sh
-creator build apple [FLAGS] [OPTIONS]
+crossbundle build apple [FLAGS] [OPTIONS]
 ```
 
 <pre>
