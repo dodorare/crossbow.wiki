@@ -47,7 +47,7 @@ Examples:
 
 ### Set up your Android device
 
-To prepare to run your Creator app on an Android device, you need an Android device running Android 4.1 (API level 16) or higher.
+To prepare to run your `CrossBow` app on an Android device, you need an Android device running Android 4.1 (API level 16) or higher.
 
 1. Enable **Developer options** and **USB debugging** on your device. Detailed instructions are available in the [Android documentation](https://developer.android.com/studio/debug/dev-options).
 2. Using a USB cable, plug your phone into your computer. If prompted on your device, authorize your computer to access your device.
@@ -73,5 +73,5 @@ rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-andro
 ```
 
 ### Next step
-[`Hello World! application`](https://github.com/creator-rs/creator/wiki/Hello-World!) with Creator
+[`Hello World! application`](https://github.com/dodorare/crossbow/wiki/Hello-World!) with CrossBow
 
