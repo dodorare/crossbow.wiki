@@ -49,9 +49,9 @@ Login with Free Apple Developer/Apple Developer Program account:
 
 <img alt="Xcode Sign in" src="https://i.imgur.com/soD5gab.png" width="400px"></img>
 
-Install `cargo-creator`:
+Install `crossbundle`:
 ```sh
-cargo install --git=https://github.com/creator-rs/creator cargo-creator
+cargo install --git=https://github.com/dodorare/crossbow crossbundle
 ```
 
 ## Build Apple app
@@ -60,18 +60,18 @@ Now everything is ready to build your application.
 
 To simplify this example we will create a new cargo project by this command:
 ```sh
-creator new game --template bevy
+crossbundle new game --template bevy
 cd game/
 ```
 
 Now run the build command:
 ```sh
-creator build apple --target=x86_64-apple-ios
+crossbundle build apple --target=x86_64-apple-ios
 ```
 
 And if you want to run on the simulator:
 ```sh
-creator run apple --target=x86_64-apple-ios
+crossbundle run apple --target=x86_64-apple-ios
 ```
 
 # Run your app on a real device
@@ -101,7 +101,7 @@ Next to `OU` - you will find Team ID. (in our case `AS9UV719T7`).
 
 Now we are good to install our app on a real device. To run/build app for a real device you will need similar to this command to be run in your cargo project:
 ```sh
-creator run apple --release --device --profile-name=aec73e2f-c2f9-4e3b-9393-be19cc52fea3.mobileprovision --team-identifier=AS9UV719T7 --identity=AF96DABFC5DEE81E339ED8755DA8D1E48A87CBFE
+crossbundle run apple --release --device --profile-name=aec73e2f-c2f9-4e3b-9393-be19cc52fea3.mobileprovision --team-identifier=AS9UV719T7 --identity=AF96DABFC5DEE81E339ED8755DA8D1E48A87CBFE
 ```
 
 Now replace test data (`aec73e2f-c2f9-4e3b-9393-be19cc52fea3.mobileprovision`, `AS9UV719T7`, `AF96DABFC5DEE81E339ED8755DA8D1E48A87CBFE`) - with your own and run command. If everything worked well - you will see new app on your device.
