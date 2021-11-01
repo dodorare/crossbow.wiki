@@ -39,7 +39,7 @@ You have to close and reopen any existing console windows for these changes to t
 
 ### Set up your Android device
 
-To prepare to run your CrossBow app on an Android device, you need an Android device running Android 4.1 (API level 16) or higher.
+To prepare to run your `CrossBow` app on an Android device, you need an Android device running Android 4.1 (API level 16) or higher.
 
 1. Enable **Developer options** and **USB debugging** on your device. Detailed instructions are available in the [Android documentation](https://developer.android.com/studio/debug/dev-options).
 2. Windows-only: Install the [Google USB Driver](https://developer.android.com/studio/run/win-usb).
