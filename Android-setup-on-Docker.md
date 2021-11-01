@@ -2,7 +2,7 @@
 
 Pre-requirements:
 
-* Cloned `creator` repository
+* Cloned `crossbow` repository
 * Installed [Docker](https://docs.docker.com/get-docker/)
 * Installed [adb](https://developer.android.com/studio/command-line/adb) (optional)
 
