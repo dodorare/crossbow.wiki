@@ -6,4 +6,4 @@ Our tool requires **Xcode** or **Android Studio** to get started. If you already
 
 |**Windows**|**MacOS** |**Linux**|**Docker**|
 |-----------|----------|---------|----------|
-|[Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Windows)|[Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-MacOS)<br/>[iOS setup](https://github.com/creator-rs/creator/wiki/iOS-setup-on-MacOS)|[Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Linux)|[Android setup](https://github.com/creator-rs/creator/wiki/Android-setup-on-Docker)|
+|[Android setup](https://github.com/dodorare/crossbow/wiki/Android-setup-on-Windows)|[Android setup](https://github.com/dodorare/crossbow/wiki/Android-setup-on-MacOS)<br/>[iOS setup](https://github.com/dodorare/crossbow/wiki/iOS-setup-on-MacOS)|[Android setup](https://github.com/dodorare/crossbow/wiki/Android-setup-on-Linux)|[Android setup](https://github.com/dodorare/crossbow/wiki/Android-setup-on-Docker)|
