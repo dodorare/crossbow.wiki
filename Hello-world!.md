@@ -1,6 +1,6 @@
 ### Generate a project
 
-Creator uses [`cargo-generate`](https://github.com/cargo-generate/cargo-generate) to generate a new project. This means that you need to install it before we proceed.
+CrossBundle uses [`cargo-generate`](https://github.com/cargo-generate/cargo-generate) to generate a new project. This means that you need to install it before we proceed.
 
 ```sh
 cargo install cargo-generate
@@ -9,11 +9,11 @@ cargo install cargo-generate
 Then you can create a new project:
 
 ```sh
-creator new project-name
-# creator new project-name --template bevy
+crossbundle new project-name
+# crossbundlenew project-name --template bevy
 ```
 
-All supported templates you can watch [`here`](https://github.com/creator-rs/creator-templates) (each branch = template).
+All supported templates you can watch [`here`](https://github.com/dodorare/crossbundle-templates) (each branch = template).
 
 ### Project overview
 
@@ -32,7 +32,7 @@ edition = "2018"
 crate-type = ["lib", "cdylib"]
 
 [dependencies]
-creator = "0.4.1"
+crossbundle = "*"
 
 [package.metadata]
 icon = "ic_launcher"
@@ -59,18 +59,18 @@ fn main() {
 
 ### Build an application
 
-Let's build and run our first Creator application.
+Let's build and run our first CrossBundle application.
 
 ```sh
 # cd project-name
-creator run android
+crossbundle run android
 # or
-creator run apple
+crossbundle run apple
 ```
 
 When the application will deploy on your device, you can attach logger
 ```sh
-creator log android
+crossbundle log android
 ```
 and you will see the message: `"Hello, project-name!"`
 
