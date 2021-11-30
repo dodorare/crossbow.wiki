@@ -44,7 +44,6 @@ FLAGS:
     -q, --quiet      No output printed to stdout
     -v, --verbose    A level of verbosity, and can be used multiple times
     -V, --version    Prints version information
-        --quad       Runs the subcommand for a `macroquad` project
 
 OPTIONS:
     -c, --current-dir <current-dir>    The current directory where to run all commands
@@ -64,6 +63,7 @@ FLAGS:
                                  package
         --release                Build optimized artifact with the `release` profile
     -V, --version                Prints version information
+        --quad                   Runs the subcommand for a `macroquad` project
 
 OPTIONS:
         --example <example>               Build the specified example
