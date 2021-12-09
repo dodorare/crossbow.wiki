@@ -38,7 +38,7 @@ To make sure it's present type this command: `keytool -h`
 
 You have to close and reopen any existing console windows for these changes to take effect.
 
-### If you want to generate AAB (Android App Bundle) u will need to use Bundletool.
+### If you want to generate AAB (Android App Bundle) u will need to install Bundletool.
 If you haven't already done so, download bundletool from the [`GitHub repository`](https://github.com/google/bundletool/releases).
 * Add `BUNDLETOOL_PATH` veriable with value `<path_to_bundletool>`.
 
