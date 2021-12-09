@@ -31,7 +31,7 @@ Take these steps to add Android-related environment variables:
 * Add `<path_to_sdk>\Sdk\emulator` to `PATH` veriable.
 * Add `<path_to_sdk>\Sdk\build-tools\<version>` to `PATH` veriable.
 
-* If you want to generate AAB (Android App Bundle) u will need to use Bundletool 
+### If you want to generate AAB (Android App Bundle) u will need to use Bundletool 
 * Add `BUNDLETOOL_PATH` veriable with value `<path_to_bundletool>`.
 
 If you haven't already done so, download bundletool from the [`GitHub repository`](https://github.com/google/bundletool/releases).
