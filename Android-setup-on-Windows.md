@@ -9,38 +9,38 @@
    - Android SDK Platform-tools
 
 Please note, `Android NDK r23-beta3` and up [`do not include libgcc anymore`](https://github.com/android/ndk/wiki/Changelog-r23#changes).
-Since the Rust 1.53.0 still needs `libgcc` to support `Android NDK r23`, an error may occur during linking. This error will most likely be [`fixed`](https://github.com/rust-lang/rust/pull/85806) in a new version of the Rust.
+Since Rust 1.53.0 still needs `libgcc` to support `Android NDK r23`, an error may occur during linking. This error will most likely be [`fixed`](https://github.com/rust-lang/rust/pull/85806) in a new version of the Rust.
 ```sh
 error: linking with `~/Android/Sdk/ndk/23.0.7272597/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android30-clang` failed: exit status: 1
   |
   = note: ld: error: unable to find library -lgcc
           clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
 ```
-For now, the easiest way to fix it is installing an older version of `Android NDK` (ex. r22).
+For now, the easiest way to fix it is by installing an older version of `Android NDK` (ex. r22).
 
 ### Add environment variables
 
 Take these steps to add Android-related environment variables:
 
 * From the Start search bar, enter ‘env’ and select **Edit environment variables for your account**.
-* Add `ANDROID_NDK_ROOT` veriable with value `<path_to_sdk>\Sdk\ndk\<version>`.<br/>(ex. `C:\Users\username\AppData\Local\Android\Sdk\ndk\22.1.7171670`)
-* Add `ANDROID_SDK_ROOT` veriable with value `<path_to_sdk>\Sdk`.<br/>(ex. `C:\Users\username\AppData\Local\Android\Sdk`)
-* Add `<path_to_sdk>\Sdk\platform-tools` to `PATH` veriable.
-* Add `<path_to_sdk>\Sdk\tools` to `PATH` veriable.
-* Add `<path_to_sdk>\Sdk\tools\bin` to `PATH` veriable.
-* Add `<path_to_sdk>\Sdk\emulator` to `PATH` veriable.
-* Add `<path_to_sdk>\Sdk\build-tools\<version>` to `PATH` veriable.
+* Add `ANDROID_NDK_ROOT` variable with value `<path_to_sdk>\Sdk\ndk\<version>`.<br/>(ex. `C:\Users\username\AppData\Local\Android\Sdk\ndk\22.1.7171670`)
+* Add `ANDROID_SDK_ROOT` variable with value `<path_to_sdk>\Sdk`.<br/>(ex. `C:\Users\username\AppData\Local\Android\Sdk`)
+* Add `<path_to_sdk>\Sdk\platform-tools` to `PATH` variable.
+* Add `<path_to_sdk>\Sdk\tools` to `PATH` variable.
+* Add `<path_to_sdk>\Sdk\tools\bin` to `PATH` variable.
+* Add `<path_to_sdk>\Sdk\emulator` to `PATH` variable.
+* Add `<path_to_sdk>\Sdk\build-tools\<version>` to `PATH` variable.
 
 Also, we need to make sure we have a java runtime environment (JRE) installed. We need a key tool utility from there. <br/>
 To make sure it's present type this command: `keytool -h`
 
-* If command above fails, add `<path_to_jre>\bin` to `PATH` environment veriable.<br/>(ex. `C:\Program Files\Android\Android Studio\jre\bin`)
+* If command above fails, add `<path_to_jre>\bin` to `PATH` environment variable.<br/>(ex. `C:\Program Files\Android\Android Studio\jre\bin`)
 
 You have to close and reopen any existing console windows for these changes to take effect.
 
 ### If you want to generate AAB (Android App Bundle) u will need to install Bundletool.
 If you haven't already done so, download bundletool from the [`GitHub repository`](https://github.com/google/bundletool/releases).
-* Add `BUNDLETOOL_PATH` veriable with value `<path_to_bundletool>`.
+* Add `BUNDLETOOL_PATH` variable with value `<path_to_bundletool>`.
 
 ### Set up your Android device
 
