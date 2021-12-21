@@ -29,7 +29,6 @@ Take these steps to add Android-related environment variables:
 * Add `<path_to_sdk>\Sdk\tools` to `PATH` variable.
 * Add `<path_to_sdk>\Sdk\tools\bin` to `PATH` variable.
 * Add `<path_to_sdk>\Sdk\emulator` to `PATH` variable.
-* Add `<path_to_sdk>\Sdk\build-tools\<version>` to `PATH` variable.
 
 Also, we need to make sure we have a java runtime environment (JRE) installed. We need a key tool utility from there. <br/>
 To make sure it's present type this command: `keytool -h`
