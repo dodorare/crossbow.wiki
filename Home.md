@@ -1,4 +1,4 @@
-![](https://github.com/creator-rs/creator/blob/master/.github/assets/splash.png)
+![](https://github.com/dodorare/crossbow/blob/main/.github/assets/splash.png?raw=true)
 
 **Welcome to Crossbow wiki!** The main purpose of this documentation is to help developers set up the environment for convenient mobile development with our utility. Depending on the platform you are using, you can select the section (Windows, macOS, Linux, Docker).
 
