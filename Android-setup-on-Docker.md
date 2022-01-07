@@ -11,19 +11,19 @@ To run an example Android application with `docker` you will need to following s
 Download the Docker image:
 
 ```sh
-docker pull ghcr.io/creator-rs/android:latest
+docker pull ghcr.io/dodorare/crossbundle-android:latest
 ```
 
 Run the following command at the root of this project:
 
 ```sh
-docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/3d ghcr.io/creator-rs/android creator build android --release
+docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/macroquad-3d ghcr.io/dodorare/crossbundle-android crossbundle build android --quad --release
 ```
 
 Install APK on connected Android phone via USB:
 
 ```sh
-adb install ./target/android/release/Creator 3D.apk
+adb install ./target/android/release/Macroquad 3D.apk
 ```
 
-Or transfer APK file `./target/android/release/Creator 3D.apk` to your phone with any messenger or any file-hosting application.
+Or transfer APK file `./target/android/release/Macroquad 3D.apk` to your phone with any messenger or any file-hosting application.
