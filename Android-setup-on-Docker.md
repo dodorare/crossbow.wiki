@@ -11,13 +11,13 @@ To run an example Android application with `docker` you will need to following s
 Download the Docker image:
 
 ```sh
-docker pull ghcr.io/dodorare/crossbundle-android:latest
+docker pull ghcr.io/dodorare/crossbundle:latest
 ```
 
 Run the following command at the root of this project:
 
 ```sh
-docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/macroquad-3d ghcr.io/dodorare/crossbundle-android crossbundle build android --quad --release
+docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/macroquad-3d ghcr.io/dodorare/crossbundle crossbundle build android --quad --release
 ```
 
 Install APK on connected Android phone via USB:
