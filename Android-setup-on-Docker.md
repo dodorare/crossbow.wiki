@@ -17,7 +17,7 @@ docker pull ghcr.io/dodorare/crossbundle:latest
 Run the following command at the root of this project:
 
 ```sh
-docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/macroquad-3d ghcr.io/dodorare/crossbundle crossbundle build android --quad --release
+docker run --rm -it -v "$(pwd)/:/src" -w /src/examples/macroquad-3d ghcr.io/dodorare/crossbundle build android --quad --release
 ```
 
 Install APK on connected Android phone via USB:
